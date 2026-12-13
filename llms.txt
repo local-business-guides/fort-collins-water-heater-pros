@@ -12,10 +12,10 @@
 - Plumber
 
 ## Guides
-- [Water heater repair Fort Collins homeowners can plan for](https://local-business-guides.github.io/fort-collins-water-heater-pros/water-heater-repair-fort-collins/): Water heater repair Fort Collins homeowners can get clear guidance on the next step. Call Fort Collins Water Heater Pros today to discuss your heater.
+- [Tankless water heater install Fort Collins homeowners can discuss](https://local-business-guides.github.io/fort-collins-water-heater-pros/tankless-water-heater-install-fort-collins/): Tankless water heater install Fort Collins homeowners can plan with guidance on fit and setup. Call Fort Collins Water Heater Pros to discuss your project.
 - [Water Heater Replacement Fort Collins](https://local-business-guides.github.io/fort-collins-water-heater-pros/water-heater-replacement-fort-collins/): Water Heater Replacement Fort Collins help for a failing or undersized unit, with clear guidance from a local team. Call today to discuss your home.
 - [Water Heater Replacement for Fort Collins Homes](https://local-business-guides.github.io/fort-collins-water-heater-pros/water-heater-replacement/): Water Heater Replacement guidance for Fort Collins homeowners, from checking the unit to planning installation. Call Fort Collins Water Heater Pros today.
-- [Tankless water heater install Fort Collins homeowners can discuss](https://local-business-guides.github.io/fort-collins-water-heater-pros/tankless-water-heater-install-fort-collins/): Tankless water heater install Fort Collins homeowners can plan with guidance on fit and setup. Call Fort Collins Water Heater Pros to discuss your project.
+- [Water heater repair Fort Collins homeowners can plan for](https://local-business-guides.github.io/fort-collins-water-heater-pros/water-heater-repair-fort-collins/): Water heater repair Fort Collins homeowners can get clear guidance on the next step. Call Fort Collins Water Heater Pros today to discuss your heater.
 - [Tankless repair Fort Collins for a troubled heater](https://local-business-guides.github.io/fort-collins-water-heater-pros/tankless-repair-fort-collins/): Tankless repair Fort Collins: Get help understanding a heater problem and your next steps from a local team. Call Fort Collins Water Heater Pros today.
 - [Tankless replacement Fort Collins for your home](https://local-business-guides.github.io/fort-collins-water-heater-pros/tankless-replacement-fort-collins/): Tankless replacement Fort Collins: Plan a suitable new heater with guidance from a local company. Call Fort Collins Water Heater Pros to discuss your home.
 - [Boiler Repair Guidance for Fort Collins Homes](https://local-business-guides.github.io/fort-collins-water-heater-pros/boiler-repair/): Need boiler repair in Fort Collins? Sort out boiler versus water heater needs and call Fort Collins Water Heater Pros to discuss your next step.
@@ -24,6 +24,7 @@
 - [Plumber near me Fort Collins for Water Heater Help](https://local-business-guides.github.io/fort-collins-water-heater-pros/plumber-near-me-fort-collins/): Plumber near me Fort Collins help for water heater repair, replacement, or installation. Get clear next steps from a local team. Call Fort Collins Water Heate
 
 ## Newsroom
+- [Fort Collins Homeowners Get New Tankless Installation Guidance in Four Formats](https://local-business-guides.github.io/fort-collins-water-heater-pros/news/2026-12-13-fort-collins-homeowners-get-new-tankless/): Fort Collins Water Heater Pros has released a tankless installation guide, with a related YouTube video, podcast episode and SoundCloud audio version. (2026-12-13)
 - [Fort Collins Homeowners Get Repair Advice in a New Water Heater Guide](https://local-business-guides.github.io/fort-collins-water-heater-pros/news/2026-12-08-fort-collins-homeowners-get-repair-advice-in-a-new/): Fort Collins Water Heater Pros has released a water heater repair guide, with related video and audio for local homeowners. (2026-12-08)
 
 ## Pages
@@ -34,4 +35,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/fort-collins-water-heater-pros/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/fort-collins-water-heater-pros/news/rss.xml)
-- [Main resource site](https://fort-collins-water-heater-pros.localwebsites.chatgpt.site)
+- [Main resource site](https://fort-collins-water-heater-pros.localwebsites.chatgpt.site/news/2026-12-10-fort-collins-homeowners-get-new-tankless-installation-guide/)
